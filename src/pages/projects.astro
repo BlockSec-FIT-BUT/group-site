@@ -9,7 +9,10 @@ const { projects } = catalog;
 <Layout title="Projects" intro="Research systems and prototypes from our work on blockchains and system security.">
   {projects.length > 0 ? <div class="grid gap-5 lg:grid-cols-2">
     {projects.map((project) => <article id={project.projectId} class="scroll-mt-8 border border-l-4 border-line border-l-accent px-6 pt-6 pb-7 md:px-8">
-      <h2 class="text-xl font-bold text-secondary">{project.title}</h2>
+      <div class="flex items-center gap-4">
+        {project.image && <img class="size-16 shrink-0 object-cover" src={withBase(project.image)} alt="" width="64" height="64" loading="lazy" />}
+        <h2 class="text-xl font-bold text-secondary">{project.title}</h2>
+      </div>
       <p class="mt-3 text-sm leading-relaxed">{project.description}</p>
       {project.members.length > 0 && <div class="mt-5">
         <h3 class="eyebrow mb-1.5 text-muted">People</h3>

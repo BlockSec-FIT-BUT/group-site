@@ -7,6 +7,21 @@ import type {PublicationInput} from '../lib/publications.ts';
 // Sources and documented corrections: docs/content-sources.md.
 export const publicationEntries: PublicationInput[] = [
     {
+        // ACM camera-ready metadata from the accepted paper; replace with the Crossref export once the DOI is registered.
+        bibtex: String.raw`@inproceedings{rolnik-defi-2026,
+  author={Roln\'{i}k, Marian-Daniel and Homoliak, Ivan and Georgas, Theodore},
+  title={Prop RFQ: Proprietary Request for Quote as Pressure-Aware Exit Pricing for Redeemable Real-World Asset Tokens},
+  booktitle={6th Workshop on Decentralized Finance and Security (DeFI '26)},
+  address={The Hague, Netherlands},
+  publisher={Association for Computing Machinery},
+  year={2026},
+  month = nov,
+  doi={10.1145/3847164.3856385},
+  isbn={979-8-4007-3025-2},
+}`,
+        personIds: ["marian-daniel-rolnik", "ivan-homoliak"],
+    },
+    {
         bibtex: String.raw`@conference{fit-c199851,
   author={David Arroyo and Rafael Mata Milla and Marc Almeida Ros and Nikolaos Lykousas and Ivan Homoliak and Constantinos Patsakis and Fran Casino},
   title={Analysing Multidisciplinary Approaches to Fight Large-Scale Digital Influence Operations},

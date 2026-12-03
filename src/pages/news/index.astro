@@ -6,11 +6,15 @@ import { withBase } from '../../lib/urls';
 import { publishedNews, formatDate } from '../../lib/news';
 const posts = await publishedNews();
 ---
-<Layout title="Notes from the group." eyebrow="04 / News & updates" intro="New work, shared ideas, and moments along the way.">
-  {posts.length > 0 ? <div class="border-b border-line">
-    {posts.map((post) => <article class="grid gap-5 border-t border-line py-9 sm:grid-cols-[160px_1fr] lg:grid-cols-[220px_1fr] lg:py-12">
-      <time class="text-sm text-muted" datetime={post.data.date.toISOString()}>{formatDate(post.data.date)}</time>
-      <div><h2 class="max-w-3xl text-3xl leading-tight font-medium tracking-[-0.045em]"><a class="transition-colors hover:text-accent" href={withBase(`/news/${post.id}/`)}>{post.data.title}</a></h2><p class="mt-4 max-w-2xl text-base leading-[1.8] text-muted">{post.data.description}</p><a class="text-link mt-6" href={withBase(`/news/${post.id}/`)}>Read update <Arrow class="size-4" /></a></div>
+<Layout title="News" intro="Announcements, awards, and updates from the group.">
+  {posts.length > 0 ? <div class="divide-y divide-line border-y border-line">
+    {posts.map((post) => <article class="grid gap-2 py-7 md:grid-cols-[200px_minmax(0,1fr)] md:gap-8">
+      <time class="eyebrow text-muted" datetime={post.data.date.toISOString()}>{formatDate(post.data.date)}</time>
+      <div>
+        <h2 class="text-xl leading-snug font-bold"><a class="link-secondary" href={withBase(`/news/${post.id}/`)}>{post.data.title}</a></h2>
+        <p class="mt-2 max-w-2xl text-sm leading-relaxed">{post.data.description}</p>
+        <a class="text-link mt-4 text-xs" href={withBase(`/news/${post.id}/`)}>Read more <Arrow class="size-3.5" /></a>
+      </div>
     </article>)}
-  </div> : <EmptyState title="No updates published yet." description="News and announcements from the group will appear here." />}
+  </div> : <EmptyState title="No news published yet." description="News and announcements from the group will appear here." />}
 </Layout>

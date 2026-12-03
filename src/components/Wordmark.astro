@@ -1,0 +1,8 @@
+---
+// Group wordmark in the FIT title style: name in a FIT-blue box.
+interface Props { class?: string }
+const { class: className = '' } = Astro.props;
+---
+<span class:list={['inline-flex items-stretch text-[17px] leading-none tracking-[0.04em] uppercase', className]}>
+  <span class="bg-fit px-2.5 py-2 text-white">BlockSec</span><span class="px-1.5 py-2">@FIT</span>
+</span>

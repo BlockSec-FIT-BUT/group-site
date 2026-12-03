@@ -36,11 +36,12 @@ See the [dependency audit](docs/dependencies.md) for checked versions and compat
 | Change | File |
 | --- | --- |
 | Group name, description, language, navigation | `src/site.config.ts` |
-| Homepage headline and introduction | `src/site.config.ts` (`home`) |
+| Homepage title and introduction | `src/site.config.ts` (`home`) |
+| Faculty name, address, footer links | `src/site.config.ts` (`faculty`) |
 | Contact text | `src/pages/contact.md` |
 | People, projects, publications | `src/data/` (publication example below) |
 | News | Copy `src/content/news/example.md`, rename it, edit it, and set `draft: false` |
-| Theme colors and fonts | `src/styles/global.css` (`@theme`, local font files) |
+| Theme colors and fonts (FIT BUT web identity) | `src/styles/global.css` (`@theme`, local font files) |
 | Layout, spacing, responsive styles | Tailwind classes in `src/pages/` and `src/layouts/` |
 | Markdown typography | `src/components/Prose.astro` (Tailwind Typography) |
 | Shared page layout | `src/layouts/Layout.astro` |
@@ -49,7 +50,7 @@ See the [dependency audit](docs/dependencies.md) for checked versions and compat
 Put images in `public/assets/images/`; reference them as `/assets/images/...` in data files.
 News filenames become `/news/filename/`. Drafts are excluded from both the list and generated pages.
 In Markdown, use `[People](/people/)` or `![Photo](/assets/images/people/person.webp)`. The GitHub Pages prefix is added automatically to these paths.
-Manrope and Instrument Serif are self-hosted. The homepage graphic is a static SVG generated at build time; neither fonts nor artwork require third-party services.
+The visual identity follows the FIT BUT website (www.fit.vut.cz): a white sheet on a grey page, uppercase tracked navigation, titles in FIT-blue boxes (`fit-title`), red buttons and links, and the dotted intro band. Colors are taken from FIT's published stylesheet. Open Sans is self-hosted; FIT's heading face, Vafle, is proprietary to BUT and is not bundled.
 Astro's lightweight client router keeps navigation within the current document. Only the full-width main content fades for 160ms; the footer is preserved and the shared shell does not animate. Font preloads avoid repeat font loading. Pages remain statically generated for GitHub Pages, and regular links still work without JavaScript. Reduced-motion preferences disable transition animations.
 
 Use `withBase()` from `src/lib/urls.ts` for internal paths in Astro components.

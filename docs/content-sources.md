@@ -27,6 +27,8 @@ Contact/profile pages were rechecked on 2026-09-29. Published academic titles, p
 | Ivana Stančíková | [Contact](https://www.fit.vut.cz/person/186193/.en) |
 | Marek Tamaškovič | [Contact](https://www.fit.vut.cz/person/187380/.en) |
 
+Profile photos for Ivan Homoliak, Samuel Olekšák, and Martin Perešíni are the official FIT person photos (`https://www.fit.vut.cz/person-photo/<id>/`, checked 2026-12-03); other members have no published FIT photo, so their cards show initials. Marian-Daniel Rolník supplied his own photo.
+
 Research interests are paraphrased from the three available curriculum pages. Jozef Drga's FIT position “External Pedagogue” is rendered as “External lecturer.” Martin Perešíni's administrative “Employee Off-record” label is not used as a public job title; his publication-based biography and verified department affiliation are retained. Profile pages list all work in this site's catalogue, not every historical item on FIT's separate teaching, grant, and publication databases. Sources remain in this document for maintenance.
 
 ## Publications

@@ -1,8 +1,7 @@
 ---
 layout: ../layouts/Layout.astro
-title: Start a conversation.
-eyebrow: 05 / Contact
-intro: Questions, connections, and new perspectives.
+title: Contact
+intro: Research enquiries and collaboration.
 ---
 
 BlockSec@FIT — Blockchains & System Security @ FIT

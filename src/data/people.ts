@@ -21,6 +21,7 @@ export const people: Person[] = [
   {
     "personId": "ivan-homoliak",
     "name": "Ivan Homoliak",
+    "photo": "/assets/images/people/ivan-homoliak.jpg",
     "role": "Principal researcher",
     "bio": "Associate professor leading BlockSec@FIT. His research covers blockchain consensus, zero-knowledge cryptography, wallet security, decentralized identity, and electronic voting.",
     "qualifications": "doc. Ing., Ph.D.",
@@ -107,6 +108,7 @@ export const people: Person[] = [
   {
     "personId": "samuel-oleksak",
     "name": "Samuel Olekšák",
+    "photo": "/assets/images/people/samuel-oleksak.jpg",
     "role": "Member",
     "bio": "Ph.D. student and co-author of SNARKlet, a system for mobile wallet synchronization using zk-SNARKs.",
     "qualifications": "Ing.",
@@ -125,6 +127,7 @@ export const people: Person[] = [
   {
     "personId": "martin-peresini",
     "name": "Martin Perešíni",
+    "photo": "/assets/images/people/martin-peresini.jpg",
     "role": "Member",
     "bio": "Researcher whose publications cover blockchain simulation, incentive attacks, consensus protocols, and cryptocurrency wallets.",
     "qualifications": "Ing., Ph.D.",
@@ -150,6 +153,22 @@ export const people: Person[] = [
     "affiliation": "Department of Intelligent Systems, Faculty of Information Technology, Brno University of Technology",
     "email": "ilas.m@fit.vut.cz",
     "researchInterests": ["Zero-knowledge Cryptoggraphy", "Decentralized identity and privacy", "Blockchains and decentralized applications"]
+  },
+  {
+    "personId": "marian-daniel-rolnik",
+    "name": "Marian-Daniel Rolník",
+    "role": "Member",
+    "bio": "Ph.D. student and first author of Prop RFQ, an onchain exit-pricing facility for redeemable real-world asset tokens.",
+    "photo": "/assets/images/people/marian-daniel-rolnik.jpg",
+    "qualifications": "Ing.",
+    "position": "Ph.D. student",
+    "affiliation": "Department of Intelligent Systems, Faculty of Information Technology, Brno University of Technology",
+    "email": "irolnik@fit.vut.cz",
+    "researchInterests": [
+      "Decentralized finance",
+      "Automated market makers and request-for-quote mechanisms",
+      "Real-world asset tokens and redemption liquidity"
+    ]
   },
   {
     "personId": "jozef-drga",

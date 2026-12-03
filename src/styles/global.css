@@ -1,43 +1,86 @@
 @import "tailwindcss";
-@import "@fontsource-variable/manrope";
-@import "@fontsource/instrument-serif/400-italic.css";
+@import "@fontsource/open-sans/400.css";
+@import "@fontsource/open-sans/600.css";
+@import "@fontsource/open-sans/700.css";
 @plugin "@tailwindcss/typography";
 
-/* Edit the identity here. Fonts are bundled locally; no external font requests. */
+/*
+ * Visual identity follows the FIT BUT web (www.fit.vut.cz/css/style-fit.v5.css):
+ * grey page with a white sheet, Open Sans, uppercase tracked navigation,
+ * FIT-blue title boxes, red links and buttons, #e8eaea hairlines.
+ * Fonts are bundled locally; no external font requests.
+ */
 @theme {
-  --color-accent: #c44225;
-  --color-ink: #20211f;
-  --color-muted: #696a65;
-  --color-line: #ddded8;
-  --color-surface: #fafaf7;
-  --color-panel: #f0f1eb;
-  --color-night: #232922;
-  --font-sans: "Manrope Variable", sans-serif;
-  --font-editorial: "Instrument Serif", Georgia, serif;
+  --color-accent: #e4002b;        /* BUT red: links, buttons, markers */
+  --color-accent-dark: #b60022;
+  --color-fit: #00a9e0;           /* FIT faculty blue: titles, active navigation */
+  --color-fit-dark: #0098ca;
+  --color-secondary: #1676d0;     /* FIT secondary blue: teaser titles, footer links */
+  --color-secondary-dark: #125ea6;
+  --color-ink: #000000;
+  --color-muted: #6f7a86;
+  --color-line: #e8eaea;
+  --color-page: #e8eaea;
+  --color-surface: #ffffff;
+  --color-panel: #f3f7f6;
+  --color-pattern: #e6efec;
+  --color-night: #2b313d;
+  --font-sans: "Open Sans", Arial, Helvetica, sans-serif;
 }
 
 @layer base {
-  html { @apply bg-surface; scroll-behavior: smooth; scrollbar-gutter: stable; }
-  body { @apply bg-surface font-sans text-ink antialiased; }
-  body { font-feature-settings: "ss01" on; }
+  html { @apply bg-page; scroll-behavior: smooth; scrollbar-gutter: stable; }
+  body { @apply bg-page font-sans text-[15px] leading-[1.785] text-ink antialiased; }
   a, button, summary { -webkit-tap-highlight-color: transparent; }
   button, summary { cursor: pointer; }
-  ::selection { @apply bg-accent text-white; }
-  :focus-visible { @apply rounded-sm outline-2 outline-offset-6 outline-accent; }
+  ::selection { @apply bg-fit text-white; }
+  :focus-visible { @apply outline-2 outline-offset-2 outline-fit; }
   summary::-webkit-details-marker { display: none; }
 }
 
-@utility page-width {
-  @apply mx-auto w-[calc(100%-3rem)] max-w-320 md:w-[calc(100%-6rem)];
+/* White sheet on the grey page, as on fit.vut.cz (.mother). */
+@utility sheet {
+  @apply mx-auto w-full max-w-360 bg-surface;
 }
+/* Content gutters (.holder / .holder--lg). */
+@utility page-width {
+  @apply px-5 md:px-10 xl:px-20;
+}
+/* Small uppercase tracked label (.b-profile__position, .footer__title). */
 @utility eyebrow {
-  @apply text-xs leading-relaxed font-semibold tracking-[0.14em] uppercase;
+  @apply text-xs leading-relaxed font-semibold tracking-[0.08em] uppercase;
+}
+/* FIT title: uppercase words set in solid blue boxes (.title.title--fit). */
+@utility fit-title {
+  @apply text-[30px] leading-[1.3636] font-normal tracking-[0.04em] text-balance uppercase md:text-[44px];
+  & > span { @apply inline bg-fit px-2.5 text-white md:px-5; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+}
+/* FIT dotted intro band (.b-intro--pattern). */
+@utility dots {
+  background-color: var(--color-pattern);
+  background-image: radial-gradient(circle at 7px 7px, #fff 2px, transparent 2.5px);
+  background-size: 14px 14px;
+}
+/* FIT button (.btn .btn__text). */
+@utility btn {
+  @apply inline-flex items-center justify-center gap-3 rounded-[1px] bg-accent px-10 py-[17px] text-sm leading-4 font-semibold tracking-[0.08em] text-white uppercase no-underline transition-colors hover:bg-accent-dark;
+}
+@utility btn-outline {
+  @apply inline-flex items-center justify-center gap-3 rounded-[1px] border-2 border-accent px-10 py-[15px] text-sm leading-4 font-semibold tracking-[0.08em] text-accent uppercase no-underline transition-colors hover:bg-accent hover:text-white;
+}
+/* Body link: red, underlined (a). */
+@utility link {
+  @apply text-accent underline underline-offset-2 transition-colors hover:text-accent-dark hover:no-underline;
+}
+/* Secondary link: FIT blue (.color-secondary, .footer__link). */
+@utility link-secondary {
+  @apply text-secondary no-underline transition-colors hover:text-secondary-dark hover:underline;
 }
 @utility text-link {
-  @apply inline-flex items-center gap-3 text-sm font-semibold underline-offset-4 transition-colors hover:text-accent hover:underline;
+  @apply inline-flex items-center gap-2 text-sm font-semibold tracking-[0.08em] text-accent uppercase transition-colors hover:text-accent-dark;
 }
 
-/* Only the full-width content region fades. The shell never animates. */
+/* Only the content region fades. The shell never animates. */
 ::view-transition-group(*) { animation: none; }
 ::view-transition-group(page-content) { overflow: clip; }
 ::view-transition-old(*),

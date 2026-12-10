@@ -489,6 +489,8 @@ export const publicationEntries: PublicationInput[] = [
       archivePrefix={arXiv},
       primaryClass={cs.CR},
       url={https://arxiv.org/abs/2505.12144}, 
-}`
+}`, 
+        personIds: ["juraj-mariani", "ivan-homoliak", "martin-peresini"],
+        projectIds: ["social-capital"],
     },
 ];

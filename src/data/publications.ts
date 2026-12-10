@@ -468,4 +468,29 @@ export const publicationEntries: PublicationInput[] = [
   }`,
         personIds: ["martin-peresini", "juraj-mariani", "ivan-homoliak"]
     },
+     {
+        bibtex: String.raw`@misc{mariani2026sokcryptocurrencymixinganonymity,
+      title={SoK: Cryptocurrency Mixing and Anonymity - Architectures, Threat Models, Operational Aspects and Security}, 
+      author={Juraj Mariani and Martin Perešíni and Ivan Homoliak},
+      year={2026},
+      eprint={2504.20296},
+      archivePrefix={arXiv},
+      primaryClass={cs.CR},
+      url={https://arxiv.org/abs/2504.20296}, 
+}`,
+        personIds: ["juraj-mariani", "martin-peresini", "ivan-homoliak"]
+    },
+    {
+        bibtex: String.raw`@misc{mariani2026proofofsocialcapitalconsensusprotocolreplacing,
+      title={From Stake to Social Influence: Quantifying the Decentralization and Security of Proof-of-Social-Capital Consensus for Blockchains}, 
+      author={Juraj Mariani and Ivan Homoliak and Martin Perešíni},
+      year={2026},
+      eprint={2505.12144},
+      archivePrefix={arXiv},
+      primaryClass={cs.CR},
+      url={https://arxiv.org/abs/2505.12144}, 
+}`, 
+        personIds: ["juraj-mariani", "ivan-homoliak", "martin-peresini"],
+        projectIds: ["social-capital"],
+    },
 ];

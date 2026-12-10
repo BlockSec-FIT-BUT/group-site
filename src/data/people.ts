@@ -100,54 +100,6 @@ export const people: Person[] = [
     ]
   },
   {
-    "personId": "richard-gazdik",
-    "name": "Richard Gazdík",
-    "role": "Member",
-    "bio": "Ph.D. student working on zero-knowledge proofs, consensus protocols, and blockchain systems.",
-    "qualifications": "Ing.",
-    "position": "Ph.D. student",
-    "affiliation": "Department of Intelligent Systems, Faculty of Information Technology, Brno University of Technology",
-    "email": "igazdik@fit.vut.cz",
-    "researchInterests": [
-      "Zero-knowledge proofs",
-      "Consensus protocols",
-      "Blockchain systems"
-    ],
-    "identifiers": [
-      {
-        "label": "ORCID",
-        "value": "0000-0001-7777-7537"
-      }
-    ]
-  },
-  {
-    "personId": "zdenek-lapes",
-    "name": "Zdeněk Lapeš",
-    "role": "Member",
-    "bio": "Member of BlockSec@FIT at the Faculty of Information Technology, Brno University of Technology.",
-    "qualifications": "Ing.",
-    "email": "ilapes@fit.vut.cz"
-  },
-  {
-    "personId": "samuel-oleksak",
-    "name": "Samuel Olekšák",
-    "photo": "/assets/images/people/samuel-oleksak.jpg",
-    "role": "Member",
-    "bio": "Ph.D. student and co-author of SNARKlet, a system for mobile wallet synchronization using zk-SNARKs.",
-    "qualifications": "Ing.",
-    "position": "Ph.D. student",
-    "affiliation": "Department of Intelligent Systems, Faculty of Information Technology, Brno University of Technology",
-    "email": "ioleksak@fit.vut.cz",
-    "phone": "+420 54114 1184",
-    "office": "A221",
-    "identifiers": [
-      {
-        "label": "ORCID",
-        "value": "0009-0008-9098-6171"
-      }
-    ]
-  },
-  {
     "personId": "michal-las",
     "name": "Michal Ľaš",
     "authorAliases": ["M. Ľaš"],
@@ -174,6 +126,54 @@ export const people: Person[] = [
       "Automated market makers and request-for-quote mechanisms",
       "Real-world asset tokens and redemption liquidity"
     ]
+  },
+  {
+    "personId": "richard-gazdik",
+    "name": "Richard Gazdík",
+    "role": "Member",
+    "bio": "Ph.D. student working on zero-knowledge proofs, consensus protocols, and blockchain systems.",
+    "qualifications": "Ing.",
+    "position": "Ph.D. student",
+    "affiliation": "Department of Intelligent Systems, Faculty of Information Technology, Brno University of Technology",
+    "email": "igazdik@fit.vut.cz",
+    "researchInterests": [
+      "Zero-knowledge proofs",
+      "Consensus protocols",
+      "Blockchain systems"
+    ],
+    "identifiers": [
+      {
+        "label": "ORCID",
+        "value": "0000-0001-7777-7537"
+      }
+    ]
+  },
+  {
+    "personId": "samuel-oleksak",
+    "name": "Samuel Olekšák",
+    "photo": "/assets/images/people/samuel-oleksak.jpg",
+    "role": "Member",
+    "bio": "Ph.D. student and co-author of SNARKlet, a system for mobile wallet synchronization using zk-SNARKs.",
+    "qualifications": "Ing.",
+    "position": "Ph.D. student",
+    "affiliation": "Department of Intelligent Systems, Faculty of Information Technology, Brno University of Technology",
+    "email": "ioleksak@fit.vut.cz",
+    "phone": "+420 54114 1184",
+    "office": "A221",
+    "identifiers": [
+      {
+        "label": "ORCID",
+        "value": "0009-0008-9098-6171"
+      }
+    ]
+  },
+  {
+    "personId": "zdenek-lapes",
+    "name": "Zdeněk Lapeš",
+    "role": "Member",
+    "bio": "Member of BlockSec@FIT at the Faculty of Information Technology, Brno University of Technology.",
+    "qualifications": "Ing.",
+    "email": "ilapes@fit.vut.cz"
   },
   {
     "personId": "jozef-drga",
